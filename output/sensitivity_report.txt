@@ -1,0 +1,32 @@
+EXERCISE 3: STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+
+Student: Ayudtud
+Student ID: TUPM-26-1939
+Random Seed: 261939
+
+ANALYSIS CONFIGURATION
+Selected Features: ['Feature_105', 'Feature_205', 'Feature_262', 'Feature_434', 'Feature_523']
+Bootstrap Repetitions: 290
+Bootstrap Confidence Level: 95%
+
+COMPARISON RESULTS
+Largest Change in Mean Difference: 0.179701
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 1
+Reproducibility Verified: True
+
+FEATURE COMPARISON
+    Feature  Available_Case_Difference  Median_Imputation_Difference  Available_Case_Rank  Median_Imputation_Rank  Absolute_Change  Changed_Difference_Sign  Changed_Ranking
+Feature_105                   0.000006                      0.000005                  4.0                     4.0         0.000001                    False            False
+Feature_205                   2.482277                      2.486971                  2.0                     2.0         0.004695                    False            False
+Feature_262                   0.000000                      0.000000                  NaN                     NaN         0.000000                    False             True
+Feature_434                  15.417653                     15.237952                  1.0                     1.0         0.179701                    False            False
+Feature_523                  -0.173253                     -0.173253                  3.0                     3.0         0.000000                    False            False
+
+INTERPRETATION
+The analysis compared available-case analysis and full-dataset median imputation.
+A total of 0 selected features changed the direction of their mean differences.
+A total of 1 selected features changed their relative ranking.
+The bootstrap confidence intervals provide an estimate of uncertainty in the group mean differences.
+Confidence intervals containing zero indicate that zero is within the estimated 95% interval.
+Reproducibility was verified by repeating the bootstrap analysis with the same random seed.
